@@ -1,0 +1,1 @@
+I will use the Wiki to answer some of the questions in the exercises and to include a brief explanation for the scripts that I created.
