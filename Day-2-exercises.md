@@ -3,3 +3,5 @@ Here, the contents are very similar to the original folder, I just removed the m
 - The answer to exercise 1 is in the folder `animals`. The folder also contains the original `mammals.py`, `birds.py` and `fish.py` scripts. The script `test_package.py` runs the `animals` package.
 
 - The answer to exercise 2 is in the folder `buggy`. The code should work when it is run now (it still has the debugger line of code).
+
+- In exercise 3, the lines that take the most time are the matrix multiplication lines (last part of the code, which I turned into a function called `X_Y_iter`. The best way to optimise this line of code is by using the `numpy` function `matmul`. I also optimised all the other sections of the code by using `numpy` functions. The difference in performance can be seen by comparing `matmult_lprof.txt` to the `new_matmult_lprof.txt`, where the latter is the modified version of the code. For `euler72.py`, the loop in the `factorize` function seems to be affecting performance the most.
