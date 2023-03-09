@@ -1,5 +1,5 @@
 I didn't include some of the answers to the exercises, as they should be in the Davinci server or in the course GitHub.
 
 I included:
-- The final version of the script that prints "Hello world" (**hello_world_marina.py**)
-- The **minimal** Jupyter Notebook where I filled the missing parts of the code.
+- The final version of the script that prints "Hello world" (`hello_world_marina.py`)
+- The `minimal.py` Jupyter Notebook where I filled the missing parts of the code.
