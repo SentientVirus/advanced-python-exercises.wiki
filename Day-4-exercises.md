@@ -1,4 +1,4 @@
-This will be the Wiki page for the exercises from day 4.
+Here I explain which files answer which exercise, and I have included the output plots as well.
 
 - The scripts `simple_math.py` and `test_simple_math.py` contain the answers to exercise 1. The run of the test is in `py.test.results.txt`.
 - The script `simple_math.py` was updated according to exercise 2, and the test documentation generated using Sphinx is in `docs/_built/html`.
