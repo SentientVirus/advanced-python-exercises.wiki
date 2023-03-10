@@ -7,7 +7,7 @@ Here I explain which files answer which exercise, and I have included the output
 <img src="https://github.com/SentientVirus/advanced-python-exercises/blob/main/day4_exercises/koch_snowflake.png">
 </p>
 
-- For exercise 4, I reuploaded the `.npy` files to load the data and I wrote a script (`script_opt.py`) that creates a plot of the new model on top of the data (`approximation.png`):
+- For exercise 4, I reuploaded the `.npy` files to load the data and I wrote a script (`script_opt.py`) that creates a plot of the new model on top of the data (`approximation.png`), but I still need to minimize a MSE function comparing this model with the original:
 <p align="center">
 <img src="https://github.com/SentientVirus/advanced-python-exercises/blob/main/day4_exercises/approximation.png">
 </p>
