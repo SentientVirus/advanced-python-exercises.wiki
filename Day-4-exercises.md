@@ -5,7 +5,7 @@ Here I explain which files answer which exercise, and I have included the output
 - For exercise 3, I added more lines of code to customised_plotting.ipynb to plot a Koch snowflake (taken from the Matplotlib documentation), and then I modified the colors and plotted several on top of each other to create a fancier image (`koch_snowflake.png`), which you can see here (I recommend a dark background):
 ![](https://github.com/SentientVirus/advanced-python-exercises/blob/main/day4_exercises/koch_snowflake.png)
 - For exercise 4, I reuploaded the `.npy` files to load the data and I wrote a script (`script_opt.py`) that creates a plot of the new model on top of the data (`approximation.png`):
-
-<img align="centre" src="https://github.com/SentientVirus/advanced-python-exercises/blob/main/day4_exercises/approximation.png">
-
+<p align="center">
+![](https://github.com/SentientVirus/advanced-python-exercises/blob/main/day4_exercises/approximation.png)
+</p>
 I don't fully understand this last exercise, and I don't know if this is exactly what was intended, so it would be nice to get some feedback.
