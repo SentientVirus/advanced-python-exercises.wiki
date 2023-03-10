@@ -1,1 +1,7 @@
 This will be the Wiki page for the exercises from day 4.
+
+- The scripts `simple_math.py` and `test_simple_math.py` contain the answers to exercise 1. The run of the test is in `py.test.results.txt`.
+- The script `simple_math.py` was updated according to exercise 2, and the test documentation generated using Sphinx is in `docs/_built/html`.
+- For exercise 3, I added more lines of code to customised_plotting.ipynb to plot a Koch snowflake (taken from the Matplotlib documentation), and then I modified the colors and plotted several on top of each other to create a fancier image:
+
+![](https://github.com/SentientVirus/advanced-python-exercises/blob/main/day4_exercises/koch_snowflake.png)
