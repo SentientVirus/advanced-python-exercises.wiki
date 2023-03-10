@@ -1,1 +1,4 @@
-Here I will write the answers to the exercises for day 5.
+For this day, the answers are mostly in the scripts and notebooks that I uploaded.
+- The `scipy_linear_algebra.py` script contains the answers to linear algebra half of the first exercise. The answers to the statistics part are in the notebook `scipy_stats.ipynb`.
+- For exercise 2, I kept the original names of the notebooks (`food`, `army` and `alcohol.ipynb`) and filled the gaps with code.
+- I created a `setup.py` file for `simple_math.py` for exercise 3, but I didn't create a package, as we did this with the animals package in a previous exercise, and we also added documentation to `simple_math.py` in the day 4 exercises.
