@@ -1,1 +1,1 @@
-I will use the Wiki to answer some of the questions in the exercises and to include a brief explanation for the scripts that I created.
+In this wiki I posted my answers to the questions in the exercises from the course _Advanced programming in python_, along with brief explanations for the scripts that I created.
